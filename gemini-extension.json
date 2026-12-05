@@ -1,6 +1,6 @@
 {
   "name": "monipix-product-video",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn one product image into a polished short product video with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
