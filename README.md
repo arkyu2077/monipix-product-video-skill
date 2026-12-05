@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://product-video.plugins.monipix.com/mc
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-product-video-skill
+gemini extensions install https://github.com/monipix/ai-product-video-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-product-video-skill
+agy plugin install https://github.com/monipix/ai-product-video-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)

@@ -1,14 +1,14 @@
 {
   "name": "monipix-product-video",
   "displayName": "Monipix Product Video",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn one product image into a polished short product video with Monipix.",
   "author": {
     "name": "Monipix",
     "url": "https://monipix.com"
   },
   "homepage": "https://monipix.com/",
-  "repository": "https://github.com/arkyu2077/monipix-product-video-skill",
+  "repository": "https://github.com/monipix/ai-product-video-skill",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Turn this product image into a polished 5-second studio video",
