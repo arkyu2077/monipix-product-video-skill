@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "monipix-product-video": {
+      "serverUrl": "https://product-video.plugins.monipix.com/mcp"
+    }
+  }
+}

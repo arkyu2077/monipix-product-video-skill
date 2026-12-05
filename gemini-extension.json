@@ -1,0 +1,12 @@
+{
+  "name": "monipix-product-video",
+  "version": "1.0.0",
+  "description": "Turn one product image into a polished short product video with Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "monipix-product-video": {
+      "httpUrl": "https://product-video.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
